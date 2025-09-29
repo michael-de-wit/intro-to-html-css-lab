@@ -1,0 +1,21 @@
+body {
+--cyberblue: #16B1CF; /* https://dribbble.com/shots/24705449-Cyberpunk-concept */
+--cyberorange: #FE902D;
+--cyberpink: #FD278A;
+--cyberblack: #1A062D;
+--cybergrey: #CCDFD9;
+--cyberyellow: #FBDD6E;
+}
+
+button {
+    font-size: rem;
+    color: white;
+    background-color: var(--cyberblack);
+    padding: 1rem 2rem;
+    border: none;
+    border-radius: .5rem;
+}
+
+p {
+    color: green;
+}
